@@ -1,0 +1,70 @@
+{
+  "num_originals": 2,
+  "num_augmented": 6,
+  "expansion_factor": 3.0,
+  "bbox_retention_rate": 1.0,
+  "transform_application_counts": {
+    "lighting": 6,
+    "angle": 4,
+    "vehicle_appearance": 5,
+    "sensor": 6
+  },
+  "original_photometrics": {
+    "luminance": {
+      "mean": 132.07,
+      "std": 6.04,
+      "min": 126.02,
+      "max": 138.11
+    },
+    "contrast_rms": {
+      "mean": 58.64,
+      "std": 3.08,
+      "min": 55.55,
+      "max": 61.72
+    },
+    "colorfulness": {
+      "mean": 15.29,
+      "std": 0.05,
+      "min": 15.23,
+      "max": 15.34
+    },
+    "sharpness": {
+      "mean": 1149.11,
+      "std": 479.34,
+      "min": 669.76,
+      "max": 1628.45
+    }
+  },
+  "augmented_photometrics": {
+    "luminance": {
+      "mean": 144.93,
+      "std": 29.74,
+      "min": 97.7,
+      "max": 183.87
+    },
+    "contrast_rms": {
+      "mean": 51.17,
+      "std": 9.52,
+      "min": 40.15,
+      "max": 66.53
+    },
+    "colorfulness": {
+      "mean": 23.46,
+      "std": 9.24,
+      "min": 9.64,
+      "max": 39.12
+    },
+    "sharpness": {
+      "mean": 782.3,
+      "std": 607.43,
+      "min": 36.99,
+      "max": 1621.03
+    }
+  },
+  "gan_training": {
+    "epochs": 50,
+    "final_g_loss": 7.3782,
+    "final_d_loss": 0.1365,
+    "num_training_patches": 36
+  }
+}

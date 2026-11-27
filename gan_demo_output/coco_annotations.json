@@ -1,0 +1,200 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "file_name": "images/claim_sedan_01_v00.jpg",
+      "width": 1200,
+      "height": 896,
+      "source_id": "claim_sedan_01",
+      "variant_index": 0,
+      "vehicle_type": "sedan"
+    },
+    {
+      "id": 2,
+      "file_name": "images/claim_sedan_01_v01.jpg",
+      "width": 1200,
+      "height": 896,
+      "source_id": "claim_sedan_01",
+      "variant_index": 1,
+      "vehicle_type": "sedan"
+    },
+    {
+      "id": 3,
+      "file_name": "images/claim_sedan_01_v02.jpg",
+      "width": 1200,
+      "height": 896,
+      "source_id": "claim_sedan_01",
+      "variant_index": 2,
+      "vehicle_type": "sedan"
+    },
+    {
+      "id": 4,
+      "file_name": "images/claim_suv_02_v00.jpg",
+      "width": 1200,
+      "height": 896,
+      "source_id": "claim_suv_02",
+      "variant_index": 0,
+      "vehicle_type": "suv"
+    },
+    {
+      "id": 5,
+      "file_name": "images/claim_suv_02_v01.jpg",
+      "width": 1200,
+      "height": 896,
+      "source_id": "claim_suv_02",
+      "variant_index": 1,
+      "vehicle_type": "suv"
+    },
+    {
+      "id": 6,
+      "file_name": "images/claim_suv_02_v02.jpg",
+      "width": 1200,
+      "height": 896,
+      "source_id": "claim_suv_02",
+      "variant_index": 2,
+      "vehicle_type": "suv"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 0,
+      "bbox": [
+        454.24,
+        365.37,
+        346.67,
+        271.7
+      ],
+      "area": 94188.72,
+      "iscrowd": 0,
+      "severity": "moderate"
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 0,
+      "bbox": [
+        491.0,
+        448.0,
+        313.0,
+        224.0
+      ],
+      "area": 70112.0,
+      "iscrowd": 0,
+      "severity": "moderate"
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 0,
+      "bbox": [
+        468.03,
+        434.67,
+        314.48,
+        310.68
+      ],
+      "area": 97702.61,
+      "iscrowd": 0,
+      "severity": "moderate"
+    },
+    {
+      "id": 4,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [
+        351.1,
+        278.38,
+        232.23,
+        212.27
+      ],
+      "area": 49296.31,
+      "iscrowd": 0,
+      "severity": "minor"
+    },
+    {
+      "id": 5,
+      "image_id": 4,
+      "category_id": 2,
+      "bbox": [
+        290.78,
+        453.66,
+        233.34,
+        216.04
+      ],
+      "area": 50410.18,
+      "iscrowd": 0,
+      "severity": "severe"
+    },
+    {
+      "id": 6,
+      "image_id": 5,
+      "category_id": 1,
+      "bbox": [
+        600.0,
+        304.0,
+        192.0,
+        188.0
+      ],
+      "area": 36096.0,
+      "iscrowd": 0,
+      "severity": "minor"
+    },
+    {
+      "id": 7,
+      "image_id": 5,
+      "category_id": 2,
+      "bbox": [
+        683.0,
+        465.0,
+        193.0,
+        189.0
+      ],
+      "area": 36477.0,
+      "iscrowd": 0,
+      "severity": "severe"
+    },
+    {
+      "id": 8,
+      "image_id": 6,
+      "category_id": 1,
+      "bbox": [
+        422.13,
+        319.53,
+        227.68,
+        240.12
+      ],
+      "area": 54672.32,
+      "iscrowd": 0,
+      "severity": "minor"
+    },
+    {
+      "id": 9,
+      "image_id": 6,
+      "category_id": 2,
+      "bbox": [
+        315.36,
+        483.55,
+        222.43,
+        232.9
+      ],
+      "area": 51802.71,
+      "iscrowd": 0,
+      "severity": "severe"
+    }
+  ],
+  "categories": [
+    {
+      "id": 0,
+      "name": "dent_and_scrape"
+    },
+    {
+      "id": 1,
+      "name": "paint_scuff"
+    },
+    {
+      "id": 2,
+      "name": "bumper_crack"
+    }
+  ]
+}

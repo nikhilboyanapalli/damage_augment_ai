@@ -1,0 +1,64 @@
+{
+  "num_originals": 2,
+  "num_augmented": 8,
+  "expansion_factor": 4.0,
+  "bbox_retention_rate": 1.0,
+  "transform_application_counts": {
+    "lighting": 8,
+    "angle": 6,
+    "vehicle_appearance": 5,
+    "sensor": 7
+  },
+  "original_photometrics": {
+    "luminance": {
+      "mean": 132.07,
+      "std": 6.04,
+      "min": 126.02,
+      "max": 138.11
+    },
+    "contrast_rms": {
+      "mean": 58.64,
+      "std": 3.08,
+      "min": 55.55,
+      "max": 61.72
+    },
+    "colorfulness": {
+      "mean": 15.29,
+      "std": 0.05,
+      "min": 15.23,
+      "max": 15.34
+    },
+    "sharpness": {
+      "mean": 1149.11,
+      "std": 479.34,
+      "min": 669.76,
+      "max": 1628.45
+    }
+  },
+  "augmented_photometrics": {
+    "luminance": {
+      "mean": 138.76,
+      "std": 30.36,
+      "min": 99.04,
+      "max": 178.84
+    },
+    "contrast_rms": {
+      "mean": 53.94,
+      "std": 10.43,
+      "min": 39.41,
+      "max": 69.01
+    },
+    "colorfulness": {
+      "mean": 21.6,
+      "std": 7.89,
+      "min": 8.1,
+      "max": 35.87
+    },
+    "sharpness": {
+      "mean": 636.04,
+      "std": 585.62,
+      "min": 35.96,
+      "max": 1599.57
+    }
+  }
+}

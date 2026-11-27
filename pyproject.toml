@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "damage-augment-ai"
+version = "1.0.0"
+description = "Vehicle damage photo augmentation pipeline for automotive aftermarket estimation-model robustness."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+    "opencv-python>=4.8.0",
+    "Pillow>=10.0.0",
+    "PyYAML>=6.0",
+    "matplotlib>=3.7.0",
+    "scipy>=1.10.0",
+]
+
+[project.scripts]
+damage-augment = "damage_augment_ai.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

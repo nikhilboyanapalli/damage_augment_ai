@@ -1,0 +1,109 @@
+preset: standard
+seed: 42
+variants_per_image: 4
+min_bbox_visibility: 0.25
+output_format: jpg
+jpeg_quality: 92
+
+lighting:
+  enabled: true
+  probability: 0.9
+  brightness_range: [-0.25, 0.25]
+  contrast_range: [0.75, 1.35]
+  gamma_range: [0.70, 1.45]
+  color_temp_kelvin_shift: [-1800, 1800]
+  shadow_probability: 0.45
+  shadow_opacity_range: [0.25, 0.55]
+  glare_probability: 0.35
+  glare_intensity_range: [0.25, 0.65]
+
+angle:
+  enabled: true
+  probability: 0.85
+  max_rotation_deg: 12.0
+  perspective_scale: 0.08
+  scale_range: [0.85, 1.15]
+  horizontal_flip_prob: 0.5
+  barrel_distortion_prob: 0.30
+  barrel_k1_range: [-0.15, 0.12]
+
+vehicle:
+  enabled: true
+  probability: 0.80
+  paint_hue_shift_deg: [-25.0, 25.0]
+  paint_sat_scale: [0.70, 1.30]
+  grime_probability: 0.35
+  grime_intensity_range: [0.15, 0.45]
+  clearcoat_glare_prob: 0.30
+
+sensor:
+  enabled: true
+  probability: 0.65
+  motion_blur_prob: 0.25
+  motion_kernel_range: [3, 9]
+  iso_noise_prob: 0.35
+  iso_sigma_range: [4.0, 16.0]
+  rain_haze_prob: 0.20
+  jpeg_artifact_prob: 0.30
+  jpeg_quality_range: [45, 85]
+
+presets:
+  mild:
+    lighting:
+      brightness_range: [-0.12, 0.12]
+      contrast_range: [0.88, 1.15]
+      shadow_probability: 0.20
+      glare_probability: 0.15
+    angle:
+      max_rotation_deg: 5.0
+      perspective_scale: 0.03
+      barrel_distortion_prob: 0.10
+    vehicle:
+      grime_probability: 0.15
+    sensor:
+      probability: 0.35
+  harsh_field:
+    lighting:
+      brightness_range: [-0.38, 0.35]
+      contrast_range: [0.65, 1.50]
+      shadow_probability: 0.65
+      glare_probability: 0.55
+    angle:
+      max_rotation_deg: 18.0
+      perspective_scale: 0.13
+      barrel_distortion_prob: 0.45
+    vehicle:
+      grime_probability: 0.55
+    sensor:
+      probability: 0.85
+      rain_haze_prob: 0.40
+  night_garage:
+    lighting:
+      brightness_range: [-0.42, -0.10]
+      contrast_range: [0.85, 1.40]
+      gamma_range: [0.65, 1.05]
+      color_temp_kelvin_shift: [-2200, -600]
+      shadow_probability: 0.70
+      glare_probability: 0.45
+    angle:
+      max_rotation_deg: 10.0
+      perspective_scale: 0.07
+    sensor:
+      probability: 0.90
+      iso_noise_prob: 0.85
+      iso_sigma_range: [10.0, 22.0]
+      motion_blur_prob: 0.45
+  rain_storm:
+    lighting:
+      brightness_range: [-0.30, -0.05]
+      contrast_range: [0.70, 1.05]
+      color_temp_kelvin_shift: [600, 2000]
+      shadow_probability: 0.25
+      glare_probability: 0.15
+    vehicle:
+      grime_probability: 0.75
+      grime_intensity_range: [0.25, 0.55]
+    sensor:
+      probability: 0.95
+      rain_haze_prob: 0.85
+      motion_blur_prob: 0.40
